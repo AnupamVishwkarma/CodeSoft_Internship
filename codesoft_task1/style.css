@@ -1,0 +1,391 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+.header {
+    background-color: #363636;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.title p {
+    font-size: 10px;
+    color: #fff;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: #ff9800;
+    transition: width 0.3s;
+}
+
+.menu a:hover {
+    color: #ff9800;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+.heroSection {
+    background-color: #4c4c4c;
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 8px 60px;
+}
+
+.heroText {
+    color: white;
+    max-width: 600px;
+    flex: 1;
+}
+
+.heroText h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.heroText p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: #0084ff;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #e68900;
+}
+
+.heroImage {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heroImage img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.heroImage img:hover {
+    transform: scale(1.03);
+}
+
+.aboutSection {
+    padding: 60px 40px;
+    background-color: #f9f9f9;
+}
+
+.aboutContent {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.aboutImage img {
+    width: 300px;
+    height: auto;
+}
+
+.aboutText {
+    flex: 1;
+}
+
+.aboutText h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #363636;
+    font-weight: bold;
+    border-bottom: 2px solid #ff9800;
+}
+
+.aboutText p {
+    font-size: 1.05rem;
+    color: #444;
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.skillsSection {
+    padding: 60px 40px;
+    background-color: #4c4c4c;
+    text-align: center;
+}
+
+.skillsSection h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: underline #ff9800;
+}
+
+.skillsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.skillCard {
+    background-color: #ff9800;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.skillCard:hover {
+    transform: translateY(-5px);
+}
+
+.projectsSection {
+    padding: 60px 40px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.projectsSection h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #363636;
+    font-weight: bold;
+    text-decoration: underline #ff9800;
+}
+
+.projectsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.projectCard {
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    text-align: left;
+}
+
+.projectCard:hover {
+    transform: translateY(-5px);
+}
+
+.projectCard img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.projectCard h3 {
+    padding: 15px 20px 0;
+    font-size: 1.3rem;
+    color: #333;
+}
+
+.projectCard p {
+    padding: 10px 20px 20px;
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+.resumeSection {
+    padding: 60px 40px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.resumeSection h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #363636;
+    font-weight: bold;
+    text-decoration: underline #ff9800;
+}
+
+.resumeSection p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.resumeBtn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #ff9800;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.resumeBtn:hover {
+    background-color: #e68900;
+}
+
+.contactSection {
+    padding: 60px 40px;
+    background-color: lightgrey;
+    text-align: center;
+}
+
+.contactSection h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #363636;
+    font-weight: bold;
+    text-decoration: underline #ff9800;
+}
+
+.contactSection p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.contactInfo p {
+    font-size: 1.1rem;
+    color: #333;
+    margin: 8px 0;
+}
+
+.footerSection {
+    background-color: #363636;
+    color: white;
+    padding: 20px 30px;
+    text-align: center;
+}
+
+.footerContent {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.footerLinks {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footerLinks a {
+    color: #ff9800;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.footerLinks a:hover {
+    color: #ffc107;
+}
+
+.servicesSection,
+.testimonialSection,
+.experienceSection,
+.blogSection {
+    padding: 60px 40px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.servicesSection h2,
+.testimonialSection h2,
+.experienceSection h2,
+.blogSection h2 {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    color: #363636;
+    font-weight: bold;
+    text-decoration: underline #ff9800;
+}
+
+.servicesSection p,
+.testimonialSection p,
+.experienceSection p,
+.blogSection p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+}

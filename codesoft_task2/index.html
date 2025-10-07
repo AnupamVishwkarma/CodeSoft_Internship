@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header>
+    <nav class="header">
+      <div class="title">
+        <h2>Online Portfolio</h2>
+        <p>Just another My Blog site</p>
+      </div>
+      <div class="menu">
+        <ul>
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#about">ABOUT ME</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#skill">SKILL</a></li>
+          <li><a href="#testimonial">TESTIMONIAL</a></li>
+          <li><a href="#experience">EXPERIENCE</a></li>
+          <li><a href="#works">WORKS</a></li>
+          <li><a href="#blog">BLOG</a></li>
+          <li><a href="#contact">CONTACT US</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="heroSection" id="home">
+      <div class="heroText">
+        <h1>ANUPAM VISHWKARMA</h1>
+        <p>
+          Hi, I am a Professional Developer and ICT Degree holder. I have five years experience in IT Sector as an ICT
+          Lecturer.
+          I’d like to bring innovative solutions to your digital challenges.
+        </p>
+        <button class="btn" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });">
+          Hire Me
+        </button>
+      </div>
+
+      <div class="heroImage">
+        <img src="image1.png" alt="Portrait of Anupam Vishwkarma" />
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="aboutSection" id="about">
+      <div class="aboutContent">
+        <div class="aboutImage">
+          <img src="image2.png" alt="Photo of Anupam Vishwkarma" />
+        </div>
+        <div class="aboutText">
+          <h2>About Me</h2>
+          <p>
+            I'm Anupam Vishwkarma, a passionate and experienced web developer with over 5 years in the IT industry.
+            I hold an ICT degree and specialize in building responsive, user-friendly websites and applications.
+            My expertise includes front-end and back-end development using modern tools like HTML, CSS, JavaScript,
+            React, Node.js, and PHP. I also have strong experience in teaching ICT, guiding students with real-world
+            tech solutions and project development.
+          </p>
+          <p>
+            I'm always looking to create elegant and functional digital experiences that solve real-world problems.
+            Let's build something amazing together!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footerSection">
+      <div class="footerContent">
+        <p>&copy; 2025 Anupam Vishwkarma. All rights reserved.</p>
+        <div class="footerLinks">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#works">Projects</a>
+          <a href="#contact">Contact</a>
+          <!-- Optional Social -->
+          <a href="https://github.com/" target="_blank">GitHub</a>
+          <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+</body>
+
+</html>
